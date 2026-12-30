@@ -1,9 +1,9 @@
 cask "asyar" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.3-5"
-  sha256 arm:   "16f0a475716a35a674e9ba5c767e0fa63d08626c2aad67895cb26cf59e0f1619",
-         intel: "706b143e87bf52deef7b825a4589a51d41e4401654cc3a86e60560bd24a674c2"
+  version "0.1.3-6"
+  sha256 arm:   "6ecba6fc9974a2993cfb3d51b265fb5b9a3cd2622a5125ff790042157075d562",
+         intel: "13999bdfe009d7e30edd07611b90485e8a5b2abe723bb9ced02709842ac4e48a"
 
   url "https://github.com/Xoshbin/asyar/releases/download/v#{version}/asyar_#{version}_#{arch}.dmg"
   name "Asyar"
